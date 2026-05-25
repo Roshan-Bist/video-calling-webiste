@@ -1,0 +1,12 @@
+.popUpContainer--profile .indvNotification{
+    background:rgb(240, 240, 240);
+    padding:20px;
+    border-radius:5px;
+    margin-top:10px;
+    margin-bottom:10px;
+}
+.notificationPanel--organizer{
+    height: 600px;
+    width:500px;
+    overflow:auto;
+}

@@ -1,0 +1,11 @@
+.buttonContainerFlex--registerOrganizer{
+    display:flex;
+    justify-content: space-between;
+}
+.buttonContainerFlex--registerOrganizer button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width:40% !important;
+    height:40px;
+}

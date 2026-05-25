@@ -1,0 +1,113 @@
+/* Left half */
+.body {
+    height: 100%;
+}
+
+.formContainer {
+    display: flex;
+    flex-flow: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.formContainer form {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.formContainer .mainLogo {
+    margin-left: 35% !important;
+    align-items: center;
+    height: 100px;
+    width: 100px;
+}
+
+.formContainer h2 {
+    margin-bottom: 30px;
+}
+
+.formContainer .stLogo {
+    width: 130px;
+}
+
+.poweredByContainer {
+    display: flex;
+    align-items: center;
+}
+
+.poweredByContainer h5 {
+    margin-right: 10px;
+}
+
+.formContainer label {
+    margin-bottom: 10px;
+    text-align: left !important;
+}
+
+.formContainer input {
+    height: 50px;
+    width: 100%;
+    margin-bottom: 30px;
+    padding-left: 20px;
+    border: 1px solid rgb(182, 182, 182);
+}
+
+.formContainer button {
+    width: 100%;
+    margin-top: 10px;
+}
+
+.formContainer .checkBoxContainer {
+    display: flex;
+    justify-content: space-between;
+}
+.formContainer .checkBoxContainer>span {
+    display: flex;
+}
+.formContainer .checkBoxContainer>span>p{
+    margin-left:5px;
+}
+.formContainer .checkBoxContainer>span>input {
+    margin-top:1px;
+    height: 20px;
+    width: 20px;
+}
+.image {
+    background: url("../../../../Images/loginBackground.jpeg");
+    background-position: center;
+    height: 100vh;
+}
+.organizerRegisterContainer{
+    height:100vh !important;
+    width:100%;
+    padding-top:30px;
+    background-size:cover;
+    background-repeat: no-repeat !important;
+}
+.blurBackground--organizerRegisterPage{
+    position:absolute;
+    top:0;
+    left:0;
+    right:0;
+    bottom:0;
+    background:url("https://img.freepik.com/free-vector/white-abstract-background-design_23-2148825582.jpg?w=2000");  
+    z-index: -1;
+}
+.popUpContainer--organizerRegisterPage{
+    position:absolute;
+    top:50px;
+    z-index:2;
+    width:50%;
+    background:white;
+    border-radius:5px;
+    padding:40px;
+    margin-left:25%;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    
+}
+/*Media queries*/
+@media only screen and (max-width: 767px) {
+    .image {
+        display: none;
+    }
+}

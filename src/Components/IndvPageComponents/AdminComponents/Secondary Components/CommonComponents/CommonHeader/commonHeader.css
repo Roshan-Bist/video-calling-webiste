@@ -1,0 +1,40 @@
+/* Top menu */
+.topMenu{
+    display: flex;
+    justify-content: space-between;
+    padding:20px;
+    color:white;
+    position:relative;
+}
+.topMenu .icon{
+    font-size:23px;
+    margin-left:13px;
+    margin-bottom:40px;
+    cursor:pointer;
+}
+.topMenu>h5{
+    margin-right:20px;
+    font-size: 15px;
+    font-family: Nunito-Bold;
+}
+
+/*Title*/
+.topMenu .title{
+    position: absolute;
+    background: white;
+    display:flex;
+    z-index: 2;
+    left:35px;
+    right:35px;
+    top:60px;
+    box-shadow: 0px 7px 2px -2px rgb(231, 231, 231);
+    border-radius:5px;
+}
+.title>h2{
+    pointer-events: none;
+    font-size:25px;
+    margin-top:20px;
+    margin-bottom:20px;
+    margin-left:20px;   
+    font-family:Nunito-bold;
+}

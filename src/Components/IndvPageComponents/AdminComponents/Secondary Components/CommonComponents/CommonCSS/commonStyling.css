@@ -1,0 +1,48 @@
+/* Visibility related properties*/
+.visibleX{
+    transform: scaleX(1);
+}
+.visibleY{
+    transform: scaleY(1);
+}
+.invisibleX{
+    transform: scaleX(0);
+}
+.invisibleY{
+    transform: scaleY(0);
+}
+.visible{
+    display:block;
+}
+.inVisible{
+    display:none;
+}
+
+/* Font related properties */
+.boldIt{
+    font-weight: bold;
+}
+.italicIt{
+    font-style: italic;
+}
+.underLineIt{
+    text-decoration: underline;
+}
+.greyDark{
+    color:rgb(107, 107, 107);
+}
+.greyLight{
+    color:rgb(153, 153, 153);
+}
+
+
+/*Other*/
+.paddingProp{
+    padding-left:35px;
+    padding-right:35px;
+    margin-top:50px;
+    
+}
+.clickableText{
+    cursor:pointer;
+}

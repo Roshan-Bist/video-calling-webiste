@@ -1,0 +1,194 @@
+@font-face {
+    font-family: "Nunito-Bold";
+    src: url("../../../../../Fonts/Nunito-Bold.ttf");
+}
+.dashBoardContainer{
+    position:relative;
+}
+
+/*Dashboard body*/
+.dashBoardContainer>.dashBoardBody{
+    padding-top:55px;
+}
+.dashBoardBody .orderStatisticsContainer,.dashBoardBody .customerCollection, .dashBoardBody .organizationCollection{
+    padding:20px;
+    height:100%;
+}
+.orderStatisticsContainer{
+    position:relative;
+}
+.orderStatisticsContainer .text-success{
+    cursor:pointer;
+}
+.orderStatisticsContainer .months{
+    position:absolute;
+    top:40px;
+    margin-left:20%;
+    background:white;
+    padding:10px;
+    padding-left:20px !important;
+    z-index:2;
+    overflow-y:auto;
+    height:350px;
+    transition: .25s ease-in-out;
+    transform-origin: top;
+}
+.orderStatisticsContainer .months li{
+    cursor:pointer;
+}
+.months .selected{
+    pointer-events: none;
+}
+.months .selected>p{
+    color:#198754 !important;
+}
+.dashBoardBody .customerCollection, .dashBoardBody .organizationCollection{
+    color:white;
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left:50px;
+    flex-flow:row;
+}
+.customerCollection .icon, .organizationCollection .icon{
+    font-size: 50px;
+    margin-right:10px;
+}
+.dashBoardBody .pccFlexBox{
+    display:flex;
+    justify-content: space-evenly;
+    margin-top:20px;
+}
+.dashBoardBody .orderContainerFlexBox{
+    display:flex;
+    margin-left:10px;
+    margin-top:20px;
+}
+.orderContainerFlexBox .orderIconContainer{
+    padding:10px;
+    text-align:center;
+}
+.pccFlexBox span{
+    text-align:center;
+}
+
+/*Map and calendar container*/
+.mapAndCalendarContainer{
+    padding-left:12px;
+}
+.mapAndCalendarContainer .map{
+    margin-top:20px;
+    padding-right:16px;
+    padding-left:0px;
+}
+.mapAndCalendarContainer .mapContainer{
+    overflow:auto;
+    height:450px;
+}
+.mapContainer svg path{
+    fill:rgb(153, 153, 153);
+}
+.mapContainer svg path:hover{
+    fill:rgb(212, 212, 212);
+    cursor:pointer;
+}
+.mapAndCalendarContainer .calendarContainer{
+    padding-left:0px;
+    margin-top:20px;
+    margin-bottom:20px;
+}
+.mapAndCalendarContainer .calendarContainerChild{
+    background:white;
+    padding:20px;
+}
+.calendarContainer .calendar{
+    border:0 !important;
+}
+.calendarContainer>div{
+    display:flex;
+    flex-flow:column;
+    align-items: center;
+}
+/*Recent events*/
+.eventFlexbox{
+    margin-top:10px;
+    cursor:pointer;
+    color:rgb(110, 110, 110);
+
+}
+.eventFlexbox:hover{
+    color:black;
+}
+.eventFlexbox .flexDiv{
+    align-items:center;
+}
+.eventFlexbox .flexDiv,.eventFlexbox .nonAlignDiv{
+    display: flex;
+    flex-flow: column;
+    justify-content: center;
+    padding-top:10px;
+    padding-bottom:10px;
+}
+.eventFlexbox .nonAlignDiv{
+    padding-left:20px;
+}
+.eventFlexbox .iconContainer{
+    height:50px;
+    width:50px;
+    border-radius:50%;
+    background:rgb(250, 239, 239);
+    border:1px solid white;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom:10px;
+}
+.eventFlexbox .iconContainer>*{
+    font-size:25px;
+    color:#198754;
+}
+
+/*Multiple component designs*/
+.sml,.nav-item>p{
+    letter-spacing: .5px;
+    font-size:14px;
+}
+.number{
+    font-family:Nunito-Bold !important;
+}
+
+
+
+/*Collectives <<may contain ones from other>>*/
+.mapAndCalendarContainer .calendarContainerChild,.titleContainer .bg-success,.titleContainer>button,.dashBoardContainer>.title,.dashBoardBody .orderStatisticsContainer,.dashBoardBody .customerCollection, .dashBoardBody .organizationCollection,.map>.bg-light,.calendar>.bg-light{
+    border-radius:5px;
+}
+
+/*media queries*/
+@media only screen and (max-width: 767px) {
+    .dashBoardBody .customerCollection{
+        margin-top:25px !important;
+    }
+    .dashBoardBody .organizationCollection{
+        margin-top:50px !important;
+    }
+    .mapAndCalendarContainer{
+        margin-top:65px !important;
+    }
+    .pccFlexBox h6{
+        font-size:15px !important;
+    }
+    .customerCollection .icon, .organizationCollection .icon{
+        visibility: visible !important;
+    }
+}
+@media only screen and (max-width: 910px){
+    .pccFlexBox h6{
+        font-size:11px; 
+    }
+}
+@media only screen and (max-width:900px){
+    .customerCollection .icon, .organizationCollection .icon{
+        visibility: hidden;
+    }
+}

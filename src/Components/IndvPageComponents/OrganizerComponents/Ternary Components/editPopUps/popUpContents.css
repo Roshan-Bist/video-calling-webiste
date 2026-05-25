@@ -1,0 +1,107 @@
+.changeMakerContainer{
+    margin-top:30px;
+}
+.changeMakerContainer> .btn-success{
+    margin-top:20px;
+}
+.changeMakerContainer > .flexBox{
+    padding-top:10px;
+}
+.changeMakerContainer > .flexBox > .innerFlex{
+    display:flex;
+    justify-content: space-between;
+    align-items:center;
+    background:rgb(248, 244, 244);
+    margin-top:10px;
+    border-radius:5px;
+    padding:20px;
+}
+.changeMakerContainer > .flexBox > .greenBorder{
+    border:1px solid #198754;
+}
+.changeMakerContainer > .flexBox > .greenBorder .bg-success{
+    display:none;
+}
+.changeMakerContainer > .flexBox > .greenBorder > h5{
+    color: #198754;
+}
+.changeMakerContainer > .flexBox > .redBorder{
+    border:1px solid #dc3545;
+}
+.changeMakerContainer > .flexBox > .redBorder .bg-danger{
+    display:none;
+}
+.changeMakerContainer > .flexBox > .redBorder > h5{
+    color: #dc3545;
+}
+.changeMakerContainer > .flexBox > .innerFlex > .buttonContainer{
+    display:inline-block;
+}
+.changeMakerContainer > .flexBox > .innerFlex > .buttonContainer > .circle {
+    padding:5px;
+    border-radius: 5px;
+    margin-right:10px;
+    cursor:pointer;
+}
+.changeMakerContainer > .flexBox > .innerFlex > .buttonContainer > .circle:hover{
+    padding:8px;
+}
+.changeMakerContainer > .flexBox > .innerFlex > .buttonContainer > .hide {
+    display:none;
+}
+.changeMakerContainer > .flexBox > .innerFlex > .buttonContainer >*{
+    color:white;
+}
+.changeMakerContainer > .flexBox > .innerFlex > .buttonContainer > .transition{
+    transition:.25s ease-in-out;
+}
+
+/* Add new */
+.popUpForm{
+    margin-top:50px;
+    padding-left:20px;
+    padding-right:20px;
+}
+.popUpForm>input{
+    width:100%;
+    height:45px;
+    font-size:15px;
+    padding-left:10px;
+    margin-bottom:10px;
+    background:rgb(241, 241, 241);
+    border:none;
+    outline:none;
+
+}
+.popUpForm h5{
+    margin-top:10px;
+}
+.popUpForm .text-danger{
+    font-size:20px;
+    font-weight:bold;
+}
+.popUpForm select{
+    margin-bottom:10px;
+}
+.popUpForm .checkBoxFlex{
+    display:flex;
+    margin-top:30px;
+}
+.popUpForm .checkBoxFlex > input {
+    margin-right:20px;
+    cursor:pointer;
+}
+.popUpForm h5{
+    margin-right:20px;
+}
+.popUpForm .parentFlex{
+    display:flex;
+    flex-wrap: wrap;
+}
+.popUpForm .btn-success{
+    margin-top:30px;
+    margin-bottom:10px;
+}
+.popUpForm .btn-danger,.popUpForm .btn-success{
+    width:100%;
+}

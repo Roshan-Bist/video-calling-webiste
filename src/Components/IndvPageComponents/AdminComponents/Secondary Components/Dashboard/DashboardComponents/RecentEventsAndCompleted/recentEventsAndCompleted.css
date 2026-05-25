@@ -1,0 +1,13 @@
+.recentEventsAndCompletedContainer .completedEventsContainer{
+    margin-left:-8px;
+}
+.recentEventsAndCompletedContainer .bg-light{
+    margin-top:20px;
+    border-radius:5px;
+}
+.recentEventsAndCompletedContainer .bg-light .contentContainer{
+    max-height:500px;
+    overflow:auto;
+    margin-top:10px;
+    padding-bottom:10px;
+}

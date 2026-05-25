@@ -1,0 +1,34 @@
+.tableContainer{
+    background:white;
+    margin-top:50px;
+    border-radius:5px;
+}
+
+/*table table*/
+table{
+    width:95%;
+    margin:0 auto;
+    text-align:center;
+    margin-top:20px;
+}
+td{
+    border:1px solid rgb(230, 230, 230);
+    padding:10px;
+}
+table .tableTitle{
+    background:rgb(243, 243, 243);
+    height:50px !important;
+}
+table .tableTitle th{
+    color:rgb(102, 102, 102);
+    padding:10px;
+}
+table .tag{
+    padding:10px;
+    border-radius:5px;
+    color:white;
+}
+table button{
+    margin-left:5px;
+    margin-top:5px;
+}

@@ -1,0 +1,30 @@
+.barChartParent,.lineChartParent{
+    padding-top:20px;
+    padding-right:20px;
+    padding-bottom:20px;
+    margin-top:20px;
+    border-radius:5px;
+}
+.barChartParent .infoContainer{
+    padding:20px;
+}
+.barChartParent .infoContainer h4 {
+    font-weight:bold;
+}
+.barChartParent .infoContainer .statsFlexBox{
+    display:flex;
+    justify-content: space-around;
+    margin-top:30px;
+}
+.barChartContainer, .lineChartContainer{
+    overflow:auto;
+    margin-left:0px !important;
+}
+
+/*media queries*/
+
+@media only screen and (max-width: 767px){
+    .barChartParent{
+        margin-top:80px;
+    }
+}

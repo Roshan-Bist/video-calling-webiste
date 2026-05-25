@@ -1,0 +1,25 @@
+.popUpContainer--organizerRegisterPage .popUpPage{
+    text-align: center;
+}
+.popUpContainer--organizerRegisterPage .popUpPage h5{
+    margin-bottom:20px;
+}
+.popUpContainer--organizerRegisterPage .popUpPage .crossButton{
+    text-align:right;
+    margin-top:10;
+    margin-bottom:20;
+}
+.popUpContainer--organizerRegisterPage .popUpPage .crossButton:hover{
+    color:rgb(206, 93, 93);
+    cursor:pointer;
+}
+.popUpContainer--organizerRegisterPage .codeEntryFlexBox input{
+    width:10%;
+    margin-left:20px;
+    height:50px;
+    width:50px;
+    text-align: center;
+}
+.popUpContainer--organizerRegisterPage button{
+    margin-top:20px;
+}

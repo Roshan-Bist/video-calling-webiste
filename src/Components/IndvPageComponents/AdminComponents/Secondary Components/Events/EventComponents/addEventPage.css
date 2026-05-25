@@ -1,0 +1,44 @@
+.paddingProp--event .flexBoxOne>div , .paddingProp--event .flexBoxTwo>div, .paddingProp--event .flexBoxThree>div, .paddingProp--event .flexBoxFour>div{
+    background:white;
+    border-radius: 5px;
+} 
+.paddingProp--event .flexBoxTwo> div{
+    padding-bottom:120px;
+}
+.paddingProp--event .flexBoxThree, .paddingProp--event .flexBoxFour{
+    margin-top:30px;
+}
+.paddingProp--event {
+    padding-left:25px !important;
+    padding-right:25px !important;
+}
+.labelContainer--addEvent{
+    position:absolute;
+    top:140px;
+    left:35px;
+    right:35px;
+    background:white;
+    padding:10px;
+    padding-left:20px;
+    padding-right:20px;
+    padding-top:15px;
+    border-radius:5px;
+    box-shadow:2px 1px 1px 2px #e7e7e7;
+}
+.labelContainer--addEvent > .flexBox--addEvent{
+    display:flex;
+    justify-content: space-between;
+    align-items:center;
+}
+.labelContainer--addEvent > .flexBox--addEvent >.crossIcon:hover{
+    color:#DC4C64;
+    cursor:pointer;
+}
+.hideLabel--addEvent{
+    display:none !important;
+}
+@media only screen and (max-width:991.98px){
+    .paddingProp--event .flexBoxTwo{
+        margin-top:20px;
+    }
+}

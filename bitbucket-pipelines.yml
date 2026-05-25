@@ -1,0 +1,20 @@
+image: node:lts
+
+pipelines:
+  default:
+    - step:
+        name: Install Dependencies
+        script:
+          - npm install
+    - parallel:
+        - step:
+            name: Start API
+            script:
+              - cd API
+              - node start
+        - step:
+            name: Start Project
+            script:
+              - cd ..
+              - npm start
+

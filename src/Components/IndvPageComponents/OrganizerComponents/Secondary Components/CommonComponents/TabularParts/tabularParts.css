@@ -1,0 +1,65 @@
+/* Header part */
+.optionsAndSearchContainer{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:10px;
+    padding-left:20px;
+    padding-right:15px;
+}
+.optionsAndSearchContainer>.buttonsContainer{
+    display:inline-block;
+}
+.optionsAndSearchContainer input{
+    margin-left:10px;
+    border:1px solid rgb(221, 221, 221);
+}
+.optionsAndSearchContainer label{
+    color:rgb(155, 155, 155);
+    font-size:13px
+}
+.optionsAndSearchContainer>.buttonsContainer>*{
+    margin-right:5px;
+}
+
+/* Footer part */
+.bottomOptions{
+    display:flex;
+    justify-content: space-evenly;
+    margin-top:20px;
+}
+.bottomOptions label{
+    margin-right:10px;
+}
+.bottomOptions select{
+    pointer-events: none;
+}
+.pageNumberContainer>button{
+    padding:10px;
+    margin-bottom:20px;
+}
+.pageNumberContainer{
+    text-align:right;
+}
+.pageNumberContainer>button{
+    margin-left:10px;
+    margin-right:10px;
+    pointer-events:none;
+}
+.pageNumberContainer>.navIcon{
+    color:rgb(170, 169, 169);
+    cursor:pointer;
+}
+.pageNumberContainer>.navIcon:hover{
+    color:black;
+}
+
+/*Media queries*/
+@media only screen and (max-width: 767px){
+    .optionsAndSearchContainer{
+        flex-flow:column;
+    }
+    .optionsAndSearchContainer>.buttonsContainer{
+        margin-top:20px;
+    }   
+}

@@ -1,0 +1,78 @@
+/* Primary components */
+.indvTaskForm{
+    height:100% !important;
+    padding:10px;
+    width:100%;
+}
+.indvTaskForm>h4{
+    margin-bottom:20px;
+    text-align:center;
+}
+.indvTaskForm>p{
+    text-align: left !important;
+}
+.indvTaskForm>input{
+    margin-bottom:20px;
+    height:30px;
+    width:90%;
+    border:none;
+    border-bottom:1px solid rgb(206, 206, 206) !important;
+    outline:none;
+}
+.noBorder{
+    border:none !important;
+    display:none;
+}
+
+/* For all the file types */
+.fileType{
+    cursor:pointer;   
+}
+.fileType>.currentImgBackground>.fileUpload , .fileType>.fileUpload{
+    height:100px;
+    width:100px;
+    margin-bottom:20px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    background:rgba(25, 135, 84,.4);
+}
+.fileType>.currentImgBackground>.fileUpload>.plusIcon , .fileType>.fileUpload>.plusIcon{
+    color:white;
+    font-size:60px;
+}
+.indvTaskForm >.buttonContainer{
+    text-align: center;
+}
+.indvTaskForm>.buttonContainer>button{
+    margin-top:20px;
+    margin-bottom:20px;
+    width:30%;
+}
+.indvTaskForm>.buttonContainer>.btn-outline-warning{
+    margin-left:20px;
+}
+
+.indvTaskForm .btn-outline-warning:hover{
+    color:white;
+}
+
+/*Additional components*/
+.indvTaskForm>select{
+    background:white;
+    width:50%;
+    height:40px;
+    margin-bottom:20px;
+    border:1px solid rgb(155,155,155);
+    color:rgb(110, 110, 110);
+    border-radius:5px;
+    padding-left:10px;
+}
+.indvTaskForm>select>option{
+    padding-left:10px;
+}
+.indvTaskForm .ql-container {
+    min-height: 10rem;
+    height: 100%;
+    margin-bottom:20px;
+}

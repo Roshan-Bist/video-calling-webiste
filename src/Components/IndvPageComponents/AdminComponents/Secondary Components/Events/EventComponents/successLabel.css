@@ -1,0 +1,60 @@
+.createdEventParent{
+    margin-top:50px;
+    border-radius:5px;
+    background:url("https://images.inc.com/uploaded_files/image/1920x1080/getty_479977238_253066.jpg")
+}
+.createdEventContainer{
+    border-radius: 5px;
+    text-align:center;
+    background:rgba(0,0,0,.5) !important;
+    padding-top:15%;
+}    
+.createdEventContainer h1{
+    font-size:150px;
+}
+.createdTicketContainer--addEvent>.bg-light,.createdEventContainer--addEvent>.bg-light,.bannerDetainsContainer--addEvent>.bg-light{
+    border-radius:5px;
+}
+.createdEventContainer--addEvent .contentContainer, .createdTicketContainer--addEvent .contentContainer{
+    padding-left:20px;
+    padding-right:20px;
+    padding-bottom:20px;
+    padding-top:10px;
+}
+.bannerDetainsContainer--addEvent .contentContainer{
+    padding-left:20px;
+    padding-right:20px;
+    padding-bottom:20px;
+}
+.bannerDetainsContainer--addEvent .contentContainer .bannerImage{
+    width:100%;
+}
+.createdTicketContainer--addEvent .contentContainer h5{
+    margin-bottom:20px;
+}
+/* { paddingLeft: 20, paddingRight: 20, paddingBottom: 20, paddingTop: 10 } */
+.createdEventContainer--addEvent .eventTypeContainer, .createdTicketContainer--addEvent .eventTypeContainer{
+    background:rgb(236, 236, 236);
+    border-radius:5px;
+    padding:20px;
+}
+.createdEventContainer--addEvent .indvDataFlex, .createdTicketContainer--addEvent .indvDataFlex{
+    display:flex;
+}
+.createdEventContainer--addEvent .dataValue, .createdTicketContainer--addEvent .dataValue{
+    margin-left:10px;
+}
+.bannerDetainsContainer--addEvent{
+    margin-top:20px;
+}
+.bannerDetainsContainer--addEvent .bg-light{
+    padding-bottom:5px;
+} 
+.buttonContainer--addEvent{
+    text-align: center;
+    margin-bottom:20px;
+    margin-top:20px;
+}
+.buttonContainer--addEvent > button{
+    width:30%;
+}

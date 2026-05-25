@@ -1,0 +1,290 @@
+{
+    "events":[
+        {
+            "id":0,
+            "thumbnail":"location",
+            "name":"Concert",
+            "location":"Basantapur",
+            "maxCustomers":100,
+            "pcSLeft":177,
+            "date":"2022-1-22"
+        },
+        {
+            "id":1,
+            "thumbnail":"location",
+            "name":"Concert",
+            "location":"Basantapur",
+            "maxCustomers":100,
+            "pcSLeft":177,
+            "date":"2022-1-22"
+        },
+        {
+            "id":2,
+            "thumbnail":"location",
+            "name":"Concert",
+            "location":"Basantapur",
+            "maxCustomers":100,
+            "pcSLeft":177,
+            "date":"2022-1-22"
+        },
+        {
+            "id":3,
+            "thumbnail":"location",
+            "name":"Concert",
+            "location":"Basantapur",
+            "maxCustomers":100,
+            "pcSLeft":177,
+            "date":"2022-1-22"
+        }
+    ],
+    "roles":[
+        {
+            "id":1,
+            "name":"Admin",
+            "permissons":["All"],
+            "actions":"none"
+        },
+        {
+            "id":2,
+            "name":"organization",
+            "permissons":["event_access","event_create","event_edit","event_delete","ticket_access","ticket_create","ticket_edit","ticket_delete","organization_dashboard","app_user_create","scanner_access","scanner_create","scanner_delete"],
+            "actions":"none"
+        },
+        {
+            "id":3,
+            "name":"scanner",
+            "permissons":["none"],
+            "actions":"none"
+        }
+    ],
+    "users":[
+        {
+            "id":1,
+            "name":"Super Admin",
+            "phone":98532312312,
+            "role":"admin"
+        },
+        {
+            "id":2,
+            "name":"Hari",
+            "phone":98334568324,
+            "role":"User"
+        },
+        {
+            "id":3,
+            "name":"Trisara",
+            "phone":9855434128,
+            "role":"Organizer"
+        }
+    ],
+    "category":[
+        {
+            "id":1,
+            "name":"Music",
+            "total":7,
+            "isActive":false
+        },
+        {
+            "id":2,
+            "name":"Yoga",
+            "total":9,
+            "isActive":true
+        },
+        {
+            "id":3,
+            "name":"Festival",
+            "total":6,
+            "isActive":true
+        },
+        {
+            "id":4,
+            "name":"Learning",
+            "total":10,
+            "isActive":true
+        },
+        {
+            "id":5,
+            "name":"Convention",
+            "total":9,
+            "isActive":false
+        }
+        
+    ],
+    "detailEvents":[
+        {
+            "id":1,
+            "name":"Developer",
+            "day":"Tuesday",
+            "date":"2022-1-22",
+            "time":"12:00:00 pm",
+            "category":"Music",
+            "organization":"QFX",
+            "nop":100,
+            "isPublished":true
+        },
+        {
+            "id":2,
+            "name":"Testing",
+            "day":"Thursday",
+            "date":"2023-4-22",
+            "time":"6:00:00 pm",
+            "category":"Learning",
+            "organization":"Edureka",
+            "nop":50,
+            "isPublished":false
+        },
+        {
+            "id":3,
+            "name":"Comitte meeting",
+            "day":"Friday",
+            "date":"2023-7-22",
+            "time":"3:00:00 pm",
+            "category":"Camp",
+            "nop":5,
+            "organization":"Camp Nou exct",
+            "isPublished":true
+        }
+    ],
+    "coupon":[
+        {
+            "id":1,
+            "code":"CMYKZKS",
+            "name":"test",
+            "event":"Food Challange",
+            "discount":2,
+            "duration":"2022-2-3 to 2023-4-5",
+            "avaliable":100,
+            "isActive":true
+        },
+        {
+            "id":2,
+            "code":"KMYKZKS",
+            "name":"brend",
+            "event":"Adventure in himalayas",
+            "discount":5,
+            "duration":"2020-1-2 to 2023-3-3",
+            "avaliable":90,
+            "isActive":false
+        },
+        {
+            "id":3,
+            "code":"DMYKZKS",
+            "name":"leat",
+            "event":"Concert",
+            "discount":3,
+            "duration":"2020-1-2 to 2023-3-3",
+            "avaliable":66,
+            "isActive":true
+        }
+    ],
+    "banner":[
+        {
+            "id":1,
+            "title":"Holi festival",
+            "isActive":true
+        },
+        {
+            "id":2,
+            "title":"Concert",
+            "isActive":false
+        },
+        {
+            "id":3,
+            "title":"Travelling Himalayas",
+            "isActive":true
+        }
+    ],
+    "reviews":[
+        {
+            "id":1,
+            "customer":"Hari Thankur",
+            "eventName":"Concert",
+            "message":"Nice concert",
+            "rate":5
+        },
+        {
+            "id":2,
+            "customer":"Ravi Kumar",
+            "eventName":"Mountain climbing",
+            "message":"Scary",
+            "rate":4
+        },
+        {
+            "id":3,
+            "customer":"Kista Bista",
+            "eventName":"Meditation camp",
+            "message":"Mind became silent",
+            "rate":5
+        }
+    ],
+    "tax":[
+        {
+            "id":1,
+            "name":"Sales",
+            "charges":100,
+            "isAllowed":false,
+            "isActive":true
+        },
+        {
+            "id":2,
+            "name":"GST",
+            "charges":1000,
+            "isAllowed":true,
+            "isActive":true
+        },
+        {
+            "id":3,
+            "name":"Commisson",
+            "charges":500,
+            "isAllowed":false,
+            "isActive":true
+        },
+        {
+            "id":4,
+            "name":"Road tax",
+            "charges":2000,
+            "isAllowed":true,
+            "isActive":false
+        }
+    ],
+    "feedback":[
+        {
+            "id":1,
+            "organizer":"QFX cinemas",
+            "message":"Nice application",
+            "rate":5
+        },
+        {
+            "id":2,
+            "organizer":"Himalaya Rides",
+            "message":"Optimized",
+            "rate":4
+        },
+        {
+            "id":3,
+            "organizer":"Hotel Yak",
+            "message":"Very great application",
+            "rate":5
+        }
+    ],
+    "faq":[
+        {
+            "id":1,
+            "question":"How to do this?",
+            "answer":"Look here lorem ipsum",
+            "isPublished":true
+        },
+        {
+            "id":2,
+            "question":"How to do this?",
+            "answer":"Look here lorem ipsum",
+            "isPublished":true
+        },
+        {
+            "id":3,
+            "question":"How to do this?",
+            "answer":"Look here lorem ipsum",
+            "isPublished":true
+        }
+    ]
+}

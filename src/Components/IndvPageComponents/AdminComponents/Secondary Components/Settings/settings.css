@@ -1,0 +1,46 @@
+.settingsPageContainer{
+    padding-left:15px;
+    padding-right:15px;
+    margin-top:30px;
+    position: relative;
+}
+.blackTransparentScreen{
+    background:rgba(0,0, 0, .3);
+    position:absolute;
+    z-index:1;
+    top: -30px;
+    left:0;
+    right:0;
+    bottom:0;
+}
+.settingsPageContainer .settingsContainer{
+    padding-left:7px;
+    padding-right:7px;
+}
+.settingsContainer .innerFlex{
+    border-radius: 5px;
+    margin-bottom:10px;
+    display:flex;
+}
+.settingsContainer .innerFlex .bg-success{
+    display:flex;
+    align-items: center;
+    padding:20px;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+.settingsContainer .innerFlex .bg-success>*{
+    font-size:30px;
+}
+.settingsContainer .innerFlex .infoContainer{
+    padding:20px;
+}
+.settingsContainer .innerFlex .infoContainer>.descriptionContainer{
+    height:50px;
+    overflow:hidden;
+    margin-bottom:15px;
+    margin-top:15px;
+}
+.infoContainer>.clickableText:hover{
+    text-decoration:underline;
+}

@@ -1,0 +1,48 @@
+.notificationContainer .buttonsContainer{
+    display:flex;
+    flex-flow:column;
+}
+.notificationContainer .buttonsContainer>*{
+    margin-bottom:15px;
+}
+.notificationContainer .inputField>h6{
+    font-size:13px;
+}
+.notificationContainer .inputField input{
+    border-radius:5px;
+}
+.notificationContainer .inputField .btn-success{
+    margin-top:70px;
+}
+.notificationContainer .inputField input,.notificationContainer .inputField textArea{
+    border:1px solid rgb(218, 218, 218);
+    width:100%;
+    padding-left:10px;
+    padding-top:5px;
+    padding-bottom:5px;
+    margin-bottom:20px;
+    outline:none;
+}
+.notificationContainer .inputField>.iconContainer{
+    border:1px solid rgb(218, 218, 218);
+    border-bottom:1px solid transparent;
+}
+.notificationContainer .inputField>button{
+    margin-bottom:20px;
+}
+.notificationContainer .appNotificationContent{
+    text-align:center;
+}
+.notificationContainer .templateContainer{
+    padding:30px; 
+}
+.notificationContainer .recieverChoose{
+    padding-left:20px;
+    padding-bottom:20px;
+}
+.notificationContainer .recieverChoose input{
+    margin-bottom:20px;
+}
+.notificationContainer .recieverChoose select{
+    margin-bottom:20px;
+}

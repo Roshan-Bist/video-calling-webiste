@@ -1,0 +1,29 @@
+.profileImage--updatePfpPopUp{
+    height:300px;
+    width:300px;
+    border-radius:50%;
+    margin-top:10px;
+    margin-bottom:20px;
+}
+.title--updatePfpPopUp{
+    margin-top:20px;
+}
+.button--updatePfpPopUp{
+    width:90%;
+}
+
+
+.fileType>.currentImgBackground>.fileUpload--updateProfilePfp>.plusIcon{
+    color:white;
+    font-size:150px;
+}
+.fileType>.currentImgBackground>.fileUpload--updateProfilePfp{
+    height:300px;
+    width:300px;
+    margin-bottom:20px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    background:rgba(25, 135, 84,.4);
+    margin-top:20px;
+}

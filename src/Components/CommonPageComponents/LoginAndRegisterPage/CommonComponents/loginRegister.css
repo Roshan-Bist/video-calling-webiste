@@ -1,0 +1,16 @@
+.registerFormContainer{
+    padding-left:30px;
+}
+.registerFormContainer>.registerForm{
+    display:flex;
+    flex-flow:column;
+    justify-content: center;
+    height:100vh;
+}
+.registerForm>input{
+    width:80%;
+}
+.registerForm>button{
+    margin-top:20px;
+    width:50%;
+}
